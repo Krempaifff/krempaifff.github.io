@@ -1,0 +1,182 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <title>Александр — разработка сайтов под ключ</title>
+  <meta name="description" content="Сайты для бизнеса и личных проектов. Лендинги, сайты компаний и интернет-магазины. Примеры работ, стоимость в гривнах и связь с Александром в Telegram.">
+  <meta name="theme-color" content="#f8f9fb">
+  <meta property="og:title" content="Александр — веб-разработчик">
+  <meta property="og:description" content="От первого эскиза до запуска сайта. Посмотрите проекты и обсудите свою идею со мной.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="https://krempaifff.github.io/assets/glass.webp">
+  <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/manrope.ttf" as="font" type="font/ttf" crossorigin>
+  <link rel="stylesheet" href="style.css">
+  <script src="main.js" defer></script>
+</head>
+<body id="top">
+  <svg class="symbols" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="plane" viewBox="0 0 24 24"><path fill="currentColor" d="M21.88 3.15C21.5 2.81 20.94 2.9 20.2 3.2L2.54 10.03c-1.25.49-1.28 1.18-.26 1.51l4.53 1.42 10.57-6.62c.51-.33.94-.14.55.2l-8.6 7.77-.35 4.61c.51 0 .73-.22 1.03-.5l2.2-2.08 4.57 3.38c1.09.61 1.85.27 2.12-1.03l3.01-14.1c.13-.64.1-1.15-.03-1.44Z"/></symbol>
+    <symbol id="x" viewBox="0 0 24 24"><path d="m5 5 14 14M19 5 5 19" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></symbol>
+    <symbol id="grid" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.75"><rect x="3" y="3" width="7" height="7" rx="1.7"/><rect x="14" y="3" width="7" height="7" rx="1.7"/><rect x="3" y="14" width="7" height="7" rx="1.7"/><rect x="14" y="14" width="7" height="7" rx="1.7"/></g></symbol>
+    <symbol id="copy" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.75" stroke-linejoin="round"><rect x="8" y="8" width="13" height="13" rx="3"/><path d="M15.5 5V4.5A1.5 1.5 0 0 0 14 3H5a2 2 0 0 0-2 2v9a1.5 1.5 0 0 0 1.5 1.5H5"/></g></symbol>
+    <symbol id="bag" viewBox="0 0 24 24"><path d="M4 8h16l1 13H3L4 8zm4 2V6a4 4 0 0 1 8 0v4" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  </svg>
+  <a href="#main" class="skip">К содержанию</a>
+  <header class="bar">
+    <div class="wrap bar-content">
+      <a href="#top" class="brand" aria-label="Александр, в начало"><img src="assets/mark.svg" width="39" height="33" alt="">Александр</a>
+      <nav id="nav" aria-label="Главное меню">
+        <a href="#work">Работы</a><a href="#services">Услуги и цены</a><a href="#about">Обо мне</a><a href="#contact">Контакты</a>
+      </nav>
+      <a class="pill dark header-contact" data-telegram href="#contact" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true"><use href="#plane"/></svg>Telegram</a>
+      <button id="burger" aria-expanded="false" aria-label="Открыть меню" aria-controls="nav"><i></i><i></i></button>
+    </div>
+  </header>
+  <main id="main">
+    <section class="hero wrap" aria-labelledby="title">
+      <div class="intro">
+        <div class="availability"><i></i>Открыт для проектов</div>
+        <h1 id="title"><span>Создаю сайты</span> <span class="blue">под ключ</span></h1>
+        <p>Я Александр, веб-разработчик. Помогу превратить вашу идею в&nbsp;готовый сайт — от&nbsp;первого эскиза до&nbsp;запуска.</p>
+        <div class="actions">
+          <button class="pill primary" data-brief>Обсудить проект</button>
+          <a class="pill outline" href="#work"><svg aria-hidden="true"><use href="#grid"/></svg>Мои работы</a>
+        </div>
+      </div>
+      <div class="sculpture" aria-hidden="true">
+        <div class="glass"><img src="assets/glass.webp" width="1254" height="1254" fetchpriority="high" alt="" draggable="false"></div>
+      </div>
+    </section>
+    <section class="wrap section work" id="work" aria-labelledby="projects-title">
+      <div class="section-heading">
+        <h2 id="projects-title">Избранные работы</h2>
+        <div class="view-switch" role="group" aria-label="Вид работ">
+          <button aria-label="Плитка" aria-pressed="true" data-view="tiles"><svg aria-hidden="true"><use href="#grid"/></svg></button>
+          <button aria-label="Список" aria-pressed="false" data-view="list"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></button>
+        </div>
+      </div>
+      <div class="projects">
+        <button class="project" data-demo="forma" aria-label="Открыть концепт сайта архитектурного бюро Forma">
+          <span class="preview forma" aria-hidden="true">
+            <img src="assets/forma.webp" alt="" width="1536" height="1024">
+            <span class="preview-nav"><b class="forma-logo">FORMA</b><span>Бюро　　Проекты　　Контакты</span><i></i></span>
+            <span class="house-title">Дом у леса</span><span class="house-info">Частная архитектура　 /　 280 м²</span>
+          </span>
+          <span class="caption"><span><strong>Forma</strong><span>Сайт архитектурного бюро</span></span><small>Концепт</small></span>
+        </button>
+        <button class="project" data-demo="pulse" aria-label="Открыть концепт интернет-магазина Pulse">
+          <span class="preview pulse" aria-hidden="true">
+            <img src="assets/pulse.webp" alt="" width="1254" height="1254">
+            <span class="preview-nav"><b class="pulse-logo"><i></i>pulse</b><span>Наушники　　О бренде　　Поддержка</span><svg><use href="#bag"/></svg></span>
+            <span class="audio-title">Pure<br>sound.</span>
+            <span class="audio-cta">Смотреть модель</span>
+          </span>
+          <span class="caption"><span><strong>Pulse</strong><span>Интернет-магазин аудиотехники</span></span><small>Концепт</small></span>
+        </button>
+      </div>
+    </section>
+    <section class="wrap section services" id="services" aria-labelledby="prices-title">
+      <div class="services-head">
+        <h2 id="prices-title">Услуги и цены</h2>
+        <p>Точная стоимость зависит от&nbsp;числа страниц, дизайна и&nbsp;функций. Согласуем её до&nbsp;начала работы.</p>
+      </div>
+      <div class="rates">
+        <details>
+          <summary>Лендинг<span>от 2 000 ₴</span><i></i></summary>
+          <div class="description"><p>Одна страница для услуги, мероприятия или запуска продукта. Покажу преимущества, отвечу на частые вопросы и добавлю форму заявки или кнопку для связи.</p><button data-brief="Лендинг">Обсудить лендинг</button></div>
+        </details>
+        <details>
+          <summary>Сайт компании<span>от 5 000 ₴</span><i></i></summary>
+          <div class="description"><p>Несколько связанных страниц для ваших услуг, команды и проектов. Продуманная навигация поможет клиенту найти нужную информацию и оставить заявку.</p><button data-brief="Сайт компании">Обсудить сайт компании</button></div>
+        </details>
+        <details>
+          <summary>Интернет-магазин<span>от 10 000 ₴</span><i></i></summary>
+          <div class="description"><p>Каталог с фильтрами, карточки товаров, корзина и оформление заказа. Отдельно обсудим способы оплаты, доставку и интеграции с вашими сервисами.</p><button data-brief="Интернет-магазин">Обсудить магазин</button></div>
+        </details>
+        <details>
+          <summary>Другой проект<span>По договорённости</span><i></i></summary>
+          <div class="description"><p>Нужен личный кабинет, сервис бронирования или обновление существующего сайта? Расскажите, что должно получиться. Предложу варианты реализации и оценю сроки.</p><button data-brief="Другой проект">Рассказать о задаче</button></div>
+        </details>
+      </div>
+    </section>
+    <section class="wrap section about" id="about" aria-labelledby="about-title">
+      <div><h2 id="about-title">Обо мне</h2></div>
+      <div class="story">
+        <p>Меня зовут Александр. Уже больше пяти лет я&nbsp;пишу код. Больше всего мне нравится момент, когда из&nbsp;простого наброска получается сайт, которым удобно пользоваться.</p>
+        <p>Работаю с вами напрямую. Сначала выясняю, кто придёт на сайт и&nbsp;что захочет сделать. Затем показываю макет, согласовываю детали, пишу код и&nbsp;проверяю результат на&nbsp;телефоне и&nbsp;компьютере.</p>
+      </div>
+    </section>
+    <footer id="contact">
+      <div class="wrap">
+        <h2>Обсудим проект?</h2>
+        <p>Опишите идею в Telegram или заполните короткую форму.<br>Я предложу решение и оценю стоимость.</p>
+        <div class="actions">
+          <a class="pill white" href="#contact" data-telegram target="_blank" rel="noopener noreferrer"><svg aria-hidden="true"><use href="#plane"/></svg>Написать в Telegram</a>
+          <button class="pill outline" data-brief>Заполнить форму</button>
+        </div>
+        <div class="footline">
+          <span>© Александр, <span id="year"></span></span>
+          <button id="copy-handle" title="Скопировать имя в Telegram"><span data-handle></span><svg aria-hidden="true"><use href="#copy"/></svg></button>
+          <a href="#top">Наверх</a>
+        </div>
+      </div>
+    </footer>
+  </main>
+
+  <dialog id="brief" aria-labelledby="brief-title">
+    <button class="close" aria-label="Закрыть"><svg aria-hidden="true"><use href="#x"/></svg></button>
+    <h2 id="brief-title">Обсудить проект</h2>
+    <p>Соберите сообщение для меня. В Telegram его можно будет проверить и отправить.</p>
+    <form>
+      <label>Что вам нужно?
+        <select name="service">
+          <option>Пока не определился</option><option>Лендинг</option><option>Сайт компании</option><option>Интернет-магазин</option><option>Другой проект</option>
+        </select>
+      </label>
+      <label>Расскажите об идее
+        <textarea name="idea" rows="4" maxlength="650" placeholder="Чем вы занимаетесь? Что должен уметь сайт? Есть ли сроки?"></textarea>
+      </label>
+      <a class="pill primary" data-telegram id="send" href="#contact" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true"><use href="#plane"/></svg>Открыть Telegram</a>
+      <button type="button" id="copy-brief">Скопировать сообщение</button>
+    </form>
+  </dialog>
+
+  <dialog id="demo" aria-labelledby="demo-title">
+    <div class="demo-head"><strong id="demo-title"></strong><button class="close" aria-label="Закрыть"><svg aria-hidden="true"><use href="#x"/></svg></button></div>
+    <article class="demo-house" hidden>
+      <img src="assets/forma.webp" width="1536" height="1024" alt="Двухэтажный дом с панорамными окнами среди сосен">
+      <b class="forma-logo">FORMA</b>
+      <div class="house-content">
+        <h3>Дом у леса</h3>
+        <p>Частная резиденция　 /　 280 м²</p>
+        <button class="pill white" id="house-more" aria-expanded="false" aria-controls="house-description">О проекте</button>
+        <p id="house-description" hidden>Первый этаж открыт в сторону леса. Сплошное остекление соединяет гостиную с террасой, а выступ второго этажа защищает её от полуденного солнца. В отделке сочетаются бетон и тёмный дуб.</p>
+      </div>
+    </article>
+    <article class="demo-shop" hidden>
+      <div class="shop-nav"><b class="pulse-logo"><i></i>pulse</b><button id="cart-open" aria-label="Открыть корзину"><svg aria-hidden="true"><use href="#bag"/></svg><span>0</span></button></div>
+      <img src="assets/pulse.webp" width="1254" height="1254" alt="Беспроводные наушники Pulse Air">
+      <div class="product">
+        <p>Беспроводные наушники</p>
+        <h3>Pulse Air</h3>
+        <div class="swatches" role="group" aria-label="Цвет наушников">
+          <button aria-pressed="true" aria-label="Мандарин"></button>
+          <button aria-pressed="false" aria-label="Синий"></button>
+          <button aria-pressed="false" aria-label="Серый"></button>
+        </div>
+        <p id="color-name">Мандарин</p>
+        <button class="pill dark" id="add-cart">В корзину · 4 990 ₴</button>
+      </div>
+      <div id="cart" hidden>
+        <h3>Корзина</h3><div id="cart-items" aria-live="polite"></div>
+        <p>Это демонстрация магазина. Оплата отключена.</p>
+        <button class="pill dark" id="cart-close">К товару</button>
+      </div>
+    </article>
+    <div class="demo-foot"><span></span><button class="pill primary" data-brief>Хочу похожий сайт</button></div>
+  </dialog>
+  <div id="toast" role="status"></div>
+</body>
+</html>
