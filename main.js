@@ -1,7 +1,7 @@
 'use strict';
 
 // Имя пользователя Telegram без @.
-const telegram = 'Askerstreamer';
+const telegram = 'SashaCodeDesign';
 const one = (selector, root = document) => root.querySelector(selector);
 const all = (selector, root = document) => Array.from(root.querySelectorAll(selector));
 const motion = matchMedia('(prefers-reduced-motion: reduce)');
